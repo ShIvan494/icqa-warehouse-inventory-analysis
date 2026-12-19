@@ -1,8 +1,8 @@
 # 📦 Warehouse Inventory Quality & ICQA Performance Analysis (Excel)
 
-![ICQA Dashboard Preview](./dashboard.png)
+![ICQA Dashboard Preview](./dashbord_ps.png)
 
-📥 **[Download Full Interactive Excel Workbook (.xlsx)](./ICQA_Inventory_Quality_Analysis.xlsx)**
+📥 **[Download Full Interactive Excel Workbook (.xlsx)](./ICQA_Warehouse_Practice_Dataset.xlsx)**
 
 ## 📌 Project Overview
 An end-to-end **Inventory Control & Quality Assurance (ICQA)** analytics dashboard built in Excel to evaluate warehouse cycle-counting accuracy, operator productivity, system transaction bottlenecks, and financial exposure across **6 relational tables** (360 cycle counts, 500 stock movements, 150 inventory snapshots, and master data for SKUs, locations, and operators).
@@ -49,4 +49,4 @@ An end-to-end **Inventory Control & Quality Assurance (ICQA)** analytics dashboa
 * **Data Modeling & Governance:** Linked fact tables (`Cycle_Counts`, `Stock_Movements`, `Inventory_Snapshot`) with master dimensions (`Products`, `Locations`, `Operators`), complete with full field documentation in `Data_Dictionary`.
 * **Data Visualization:** Executive `ICQA_Dashboard` featuring KPI cards, combo charts, conditional formatting benchmarks, and a structured `Overview` cover sheet.
 
-![Overview Cover Sheet](./overview.png)
+![Overview Cover Sheet](./Overview_pt.png)
